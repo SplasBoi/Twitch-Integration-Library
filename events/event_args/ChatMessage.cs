@@ -74,7 +74,7 @@ public class ChatMessage : EventArgs
     public string MessageId { get; init; } = "";
 
     [JsonPropertyName("message")]
-    public MessageContent Message { get; init; } = new();
+    public MessageContent Content { get; init; } = new();
 
     [JsonPropertyName("color")]
     public string Color { get; init; } = "";
