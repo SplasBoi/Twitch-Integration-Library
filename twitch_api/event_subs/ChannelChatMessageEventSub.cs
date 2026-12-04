@@ -8,7 +8,7 @@ namespace TIL.TwitchAPI.EventSubs;
 /// <summary>
 /// Channel chat message received event.
 /// </summary>
-class ChannelChatMessageEventSub : IEventSub
+public partial class ChannelChatMessageEventSub : IEventSub
 {
     public Scopes.Requirement GetScopeRequirement()
     {
